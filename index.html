@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Younes Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- زر Contact -->
+<header class="top-bar">
+  <a href="contact.html" class="contact-btn">Contact</a>
+</header>
+
+<div class="container">
+
+  <div class="left">
+    <h1 class="title">YOUNES</h1>
+    <h2 class="subtitle">WEB DEVELOPER</h2>
+
+    <p class="desc">
+      Moroccan developer specialized in HTML, CSS and JavaScript.
+    </p>
+
+    <div class="buttons">
+      <a href="#about" class="btn">About Me</a>
+      <a href="#" onclick="showComingSoon()" class="btn">Projects</a>
+    </div>
+  </div>
+
+  <div class="right">
+    <div class="image-frame">
+      <img src="a.webp" alt="me">
+    </div>
+  </div>
+
+</div>
+
+<section id="about" class="about">
+  <h2>About Me</h2>
+
+  <p id="text">
+    My name is Younes, I am a Moroccan web developer.
+  </p>
+
+  <button onclick="translateText()" class="btn">Translate</button>
+
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+  </div>
+</section>
+
+<script>
+// ترجمة
+function translateText() {
+  const text = document.getElementById("text");
+
+  if (text.innerHTML.includes("My name")) {
+    text.innerHTML = "اسمي يونس، أنا شاب مغربي مبرمج مواقع.";
+  } else {
+    text.innerHTML = "My name is Younes, I am a Moroccan web developer.";
+  }
+}
+
+// Coming Soon
+function showComingSoon() {
+  alert("🚧 Coming Soon...");
+}
+
+// Cursor
+const dot = document.querySelector(".cursor-dot");
+const ring = document.querySelector(".cursor-ring");
+
+let mouseX = 0;
+let mouseY = 0;
+let ringX = 0;
+let ringY = 0;
+
+document.addEventListener("mousemove", (e) => {
+  mouseX = e.clientX;
+  mouseY = e.clientY;
+
+  dot.style.left = mouseX + "px";
+  dot.style.top = mouseY + "px";
+});
+
+function animate() {
+  ringX += (mouseX - ringX) * 0.15;
+  ringY += (mouseY - ringY) * 0.15;
+
+  ring.style.left = ringX + "px";
+  ring.style.top = ringY + "px";
+
+  requestAnimationFrame(animate);
+}
+animate();
+
+// تختفي إذا خرج الماوس
+document.addEventListener("mouseleave", () => {
+  dot.style.opacity = "0";
+  ring.style.opacity = "0";
+});
+
+document.addEventListener("mouseenter", () => {
+  dot.style.opacity = "1";
+  ring.style.opacity = "1";
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,237 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  color: white;
+
+  /* الخلفية */
+  background: url('bg.png') no-repeat center center/cover;
+
+  cursor: none;
+}
+
+/* Cursor */
+.cursor-dot {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: orange;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+}
+
+.cursor-ring {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  border: 2px solid orange;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 999;
+  transition: opacity 0.2s;
+}
+
+/* زر Contact */
+.top-bar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+}
+
+.contact-btn {
+  padding: 10px 20px;
+  border: 2px solid orange;
+  color: orange;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.contact-btn:hover {
+  background: orange;
+  color: black;
+  box-shadow: 0 0 15px orange;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+}
+
+/* النص */
+.title {
+  font-size: 70px;
+  color: orange;
+}
+
+.subtitle {
+  font-size: 30px;
+}
+
+.desc {
+  margin: 20px 0 40px 0; /* حل مشكلة التداخل */
+  color: #ddd;
+}
+
+/* الأزرار */
+.buttons {
+  margin-top: 7px;
+}
+
+.btn {
+  padding: 22px 48px;
+  border: 2px solid orange;
+  color: orange;
+  text-decoration: none;
+  margin-right: 10px;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: orange;
+  color: black;
+  box-shadow: 0 0 15px orange;
+}
+
+/* الصورة */
+.image-frame {
+  padding: 12px;
+  border: 2px solid orange;
+  border-radius: 15px;
+  box-shadow: 0 0 20px orange;
+  transition: 0.3s;
+}
+
+.image-frame:hover {
+  transform: scale(1.05);
+}
+
+.image-frame img {
+  width: 520px;
+  border-radius: 10px;
+}
+
+/* About */
+.about {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+/* النص */
+.about p {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+/* زر الترجمة (تم إصلاحه 🔥) */
+.about button {
+  padding: 12px 28px;
+  border: 2px solid orange;
+  color: orange;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.about button:hover {
+  background: orange;
+  color: black;
+  box-shadow: 0 0 15px orange;
+}
+
+/* المهارات */
+.skills {
+  margin-top: 20px;
+}
+
+.skills span {
+  margin: 10px;
+  padding: 10px 20px;
+  border: 1px solid orange;
+  border-radius: 8px;
+  display: inline-block;
+}
+/* خلفية */
+body {
+  margin: 0;
+  font-family: Arial;
+  color: white;
+  background: url('bg.png') no-repeat center center/cover;
+}
+
+/* زر الرجوع */
+.back-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  color: orange;
+  border: 2px solid orange;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: orange;
+  color: black;
+  box-shadow: 0 0 15px orange;
+}
+
+/* العنوان */
+.title {
+  text-align: center;
+  font-size: 60px;
+  margin-top: 80px;
+  color: orange;
+}
+
+/* الكونتينر */
+.contact-container {
+  display: grid;
+  grid-template-columns: repeat(2, 250px);
+  justify-content: center;
+  gap: 40px;
+  margin-top: 80px;
+}
+
+/* الأزرار */
+.contact-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 130px;
+  border: 2px solid orange;
+  border-radius: 15px;
+  color: orange;
+  text-decoration: none;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+/* Hover */
+.contact-box:hover {
+  background: orange;
+  color: black;
+  box-shadow: 0 0 20px orange;
+  transform: scale(1.05);
+}
+
+/* النص الصغير (Discord ID) */
+.contact-box small {
+  margin-top: 5px;
+  font-size: 12px;
+}
